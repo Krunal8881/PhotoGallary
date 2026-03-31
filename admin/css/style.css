@@ -1,0 +1,97 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #eef2f7;
+}
+
+
+/* SIDEBAR */
+.bg-dark {
+    background: linear-gradient(180deg, #0f2027, #203a43, #2c5364) !important;
+    box-shadow: 5px 0 25px rgba(0,0,0,0.5);
+    position: sticky;
+    top: 0;
+}
+
+/* LOGO */
+.bg-dark img {
+    border: 3px solid rgba(255,255,255,0.7);
+    padding: 2px;
+    transition: 0.3s;
+}
+.bg-dark img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #fff;
+}
+
+/* TITLE */
+.bg-dark h5 {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* NAV LINKS */
+.nav-link {
+    color: #ccc !important;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-link:hover {
+    background: linear-gradient(45deg, #ff9800, #ff3cac);
+    color: #fff !important;
+    transform: translateX(10px);
+    box-shadow: 0 0 12px rgba(255, 60, 172, 0.6);
+}
+
+/* ACTIVE LINK */
+.nav-link.active {
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: #fff !important;
+}
+
+/* USER NAME */
+.bg-dark p {
+    text-align: center;
+    font-weight: 500;
+}
+
+/* BUTTON */
+.btn {
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* MAIN CONTENT */
+.bg-light {
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7) !important;
+}
+
+/* CARD (for dashboard pages) */
+.card {
+    border-radius: 15px;
+    border: none;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-thumb {
+    background: #ff9800;
+    border-radius: 10px;
+}
